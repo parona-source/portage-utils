@@ -172,7 +172,7 @@ atom_explode_cat(const char *atom, const char *cat)
 							*ptr = '\0';
 							ptr += 3;
 						} else if (strncmp(ptr, "(-)", 3) == 0) {
-							w->sfx_cond = ATOM_UC_PREV_ENABLED;
+							w->sfx_cond = ATOM_UC_PREV_DISABLED;
 							*ptr = '\0';
 							ptr += 3;
 						} else {
